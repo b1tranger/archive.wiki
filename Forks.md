@@ -10,7 +10,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 ---
 
 > Community Projects
-- find Community Projects here
+- find Community Projects [here](https://github.com/b1tranger/archive/wiki/Community-Projects)
 
 
 <!--  [  ] <br> see [Live Website]() -->
