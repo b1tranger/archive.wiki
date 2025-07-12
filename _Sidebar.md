@@ -1,10 +1,8 @@
 # Contents
 
-[Home](https://github.com/b1tranger/archive/wiki)
+> go home [Home](https://github.com/b1tranger/archive/wiki)
 
----
-
-see my [GitHub Stars / List](https://github.com/b1tranger?tab=stars)
+> see my [GitHub Stars / List](https://github.com/b1tranger?tab=stars)
 
 ---
 
