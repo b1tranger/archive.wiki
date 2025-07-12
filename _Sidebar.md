@@ -19,4 +19,4 @@
 > Academic Repositories
 
 - [Courses Archive](https://github.com/b1tranger/archive/wiki/Courses-Archive) 
-- 
+- [Academic Projects](https://github.com/b1tranger/archive/wiki/Academic-Projects)

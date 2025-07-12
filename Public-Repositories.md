@@ -15,7 +15,7 @@ this is where my public repositories will be listed so I can keep them separate 
 > Academic Repositories 
 
 - find Courses Archive [here](https://github.com/b1tranger/archive/wiki/Courses-Archive)
-- find Academic Projects [here]
+- find Academic Projects [here](https://github.com/b1tranger/archive/wiki/Academic-Projects)
 
 
 
