@@ -5,7 +5,7 @@
 
 ---
 
-- Public Repositories
+- [Public Repositories](https://github.com/b1tranger/archive/wiki/Public-Repositories)
 - Forks
-- Private Repositories
+- [Private Repositories](https://github.com/b1tranger/archive/wiki/Private-Repositories)
 - 
