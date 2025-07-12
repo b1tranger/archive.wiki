@@ -1,2 +1,8 @@
 this is where I will link my private repositories for my own convenience.
 I may or may not leave some out concerning privacy.
+
+- https://github.com/b1tranger/test-git-repo [ test repositorr ]
+- https://github.com/b1tranger/redirector [ Website Redirector ]
+<br> https://github.com/b1tranger/temp.ouits.sch.redirector [ oUITS redirector ]
+- https://github.com/b1tranger/Writings_10.10.24 [ Writing Backup ]
+- 
