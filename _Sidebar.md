@@ -6,6 +6,6 @@
 ---
 
 - [Public Repositories](https://github.com/b1tranger/archive/wiki/Public-Repositories)
-- Forks
+- [Forks](https://github.com/b1tranger/archive/wiki/Forks)
 - [Private Repositories](https://github.com/b1tranger/archive/wiki/Private-Repositories)
 - 
