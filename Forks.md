@@ -6,6 +6,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/Microsoft-Activation-Scripts
 - https://github.com/b1tranger/easy-mingw-installer
 - https://github.com/b1tranger/Competitive-Programming-Reference-Bangla
+- https://github.com/b1tranger/tech-interview-handbook
 
 ---
 
