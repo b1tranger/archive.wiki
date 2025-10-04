@@ -4,7 +4,5 @@ I may or may not leave some out concerning privacy.
 - https://github.com/b1tranger/test-git-repo [ test repositorr ]
 - https://github.com/b1tranger/redirector [ Website Redirector ]
 - https://github.com/b1tranger/Writings_10.10.24 [ Writing Backup ]
-- #Blood Donation
--- https://github.com/b1tranger/BD.UITS-CSE55-B
--- https://github.com/b1tranger/BD.oU1TS
--- https://github.com/b1tranger/BD.NDC22-G2
+- #Blood Donation: https://github.com/b1tranger/BD.UITS-CSE55-B
+| https://github.com/b1tranger/BD.oU1TS | https://github.com/b1tranger/BD.NDC22-G2
