@@ -8,7 +8,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/.github-backup
 - https://github.com/b1tranger/b1t.aard2-web
 - https://github.com/b1tranger/Backup-ou1ts.github.io
-- https://github.com/b1tranger/betanet
+- https://github.com/b1tranger/b1t.betanet
 - https://github.com/b1tranger/coffeeHubb-demo
 - https://github.com/b1tranger/Competitive-Programming-Reference-Bangla
 - https://github.com/b1tranger/CP-Solutions
