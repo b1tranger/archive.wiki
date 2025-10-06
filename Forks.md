@@ -6,7 +6,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/b1t.academics.PhD-Application
 ---
 - https://github.com/b1tranger/.github-backup
-- https://github.com/b1tranger/aard2-web
+- https://github.com/b1tranger/b1t.aard2-web
 - https://github.com/b1tranger/Backup-ou1ts.github.io
 - https://github.com/b1tranger/betanet
 - https://github.com/b1tranger/coffeeHubb-demo
