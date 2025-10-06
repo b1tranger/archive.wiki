@@ -2,7 +2,7 @@ this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
 
 - https://github.com/b1tranger/b1t.linuxjourney
-- https://github.com/b1tranger/first-contributions
+- https://github.com/b1tranger/b1t.first-contributions
 - https://github.com/b1tranger/b1t.academics.PhD-Application
 ---
 - https://github.com/b1tranger/.github-backup
