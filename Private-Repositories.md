@@ -1,7 +1,7 @@
 this is where I will link my private repositories for my own convenience.
 I may or may not leave some out concerning privacy.
 
-https://github.com/b1tranger/b1tranger.github.io [ portfolio ]
+- https://github.com/b1tranger/b1tranger.github.io [ portfolio ]
 ---
 - https://github.com/b1tranger/test-git-repo [ test repositorr ]
 - https://github.com/b1tranger/redirector [ Website Redirector ]
