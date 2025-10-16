@@ -11,6 +11,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/b1t.auto-archiver
 - https://github.com/b1tranger/b1t.Apotheosis
 - https://github.com/b1tranger/b1t.EndPoem 
+- https://github.com/b1tranger/b1t.Islamic-Text-Dataset
 
 ---
 - https://github.com/b1tranger/.github-backup
