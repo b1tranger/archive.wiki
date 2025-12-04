@@ -15,5 +15,5 @@
 
 > forks
 
-- [processor-boost-mode.md](https://gist.github.com/b1tranger/6b4753483a499a919cc7dd7eebac2417) [ [Source](https://gist.github.com/ehsan18t/268fa28f581e512a0a0df66b95daab88) ]
+- [Enable Processor Boost Mode Control in Windows](https://gist.github.com/b1tranger/6b4753483a499a919cc7dd7eebac2417) [ [Source](https://gist.github.com/ehsan18t/268fa28f581e512a0a0df66b95daab88) ]
 - 
