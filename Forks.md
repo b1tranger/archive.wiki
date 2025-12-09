@@ -1,6 +1,8 @@
 this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
 
+- https://github.com/b1tranger/b1t.Re-Malwack (ad blocker)
+- https://github.com/b1tranger/b1t.AdAway (ad blocker)
 - https://github.com/b1tranger/b1t.awesome-motherfucking-website
 - https://github.com/b1tranger/b1t.resume
 - https://github.com/b1tranger/b1t.FileConverter
