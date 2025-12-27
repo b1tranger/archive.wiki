@@ -4,11 +4,10 @@ I may or may not leave some out concerning privacy.
 - https://github.com/b1tranger/handcraft_ecom [ family business ]
 - https://github.com/b1tranger/b1tranger.github.io [ portfolio ]
 ---
+### friends
 - https://github.com/b1tranger/ridaun-demo
 - https://github.com/b1tranger/jannat-demo
-
 ---
-- https://github.com/b1tranger/jannat-demo [ demo spck editor ]
 - https://github.com/b1tranger/test-git-repo [ test repositorr ]
 - https://github.com/b1tranger/redirector [ Website Redirector ]
 - https://github.com/b1tranger/Writings_10.10.24 [ Writing Backup ]
