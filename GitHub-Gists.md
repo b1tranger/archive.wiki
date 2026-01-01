@@ -9,7 +9,7 @@
 - [My python learning record](https://gist.github.com/b1tranger/65c517847062857ac68ea6c83a214ac0) 
 - [BRACU Academic Repos](https://gist.github.com/b1tranger/27f476e6b1498c0969c3827918ba7e89)
 - [Books around GitHub](https://gist.github.com/b1tranger/fd64cfd4ff674264737b460523431d4c)
-- 
+- [VScodeSettings.md](https://gist.github.com/b1tranger/947338764fb8b1bf9960567e7180e0f8)
 
 ---
 
