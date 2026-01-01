@@ -3,6 +3,11 @@ this is where my public repositories will be listed so I can keep them separate 
 
 - https://github.com/b1tranger/game-made-with-antigravity
 
+---
+
+> Learning
+
+- https://github.com/b1tranger/python_G_colab
 
 ---
 
