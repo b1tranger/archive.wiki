@@ -26,7 +26,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 
 ---
 ### \# friends <br>
-[b1t.Godot-maruf](https://github.com/b1tranger/b1t.Godot-maruf), [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.coffeeHubb-demo](https://github.com/b1tranger/b1t.coffeeHubb-demo)
+[b1t.Godot-maruf](https://github.com/b1tranger/b1t.Godot-maruf), [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.coffeeHubb-demo](https://github.com/b1tranger/b1t.coffeeHubb-demo), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis)
 ---
 - https://github.com/b1tranger/.github-backup
 - https://github.com/b1tranger/Backup-ou1ts.github.io
