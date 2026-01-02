@@ -1,8 +1,7 @@
 this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
 
-- https://github.com/b1tranger/b1t.slob &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/)
-- https://github.com/b1tranger/b1t.aard2-web &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/)
+- [b1t.slob](https://github.com/b1tranger/b1t.slob) + [b1t.aard2-web](https://github.com/b1tranger/b1t.aard2-web) &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/) + [Wikipedia](http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/)
 - https://github.com/b1tranger/b1t.Hands-On-Large-Language-Models
 - https://github.com/b1tranger/b1t.Competitive-Programming-A-Complete-Guideline
 - https://github.com/b1tranger/b1t.Re-Malwack (ad blocker)
