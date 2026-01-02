@@ -1,7 +1,12 @@
 this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
 
+### \# friends <br>
+[b1t.Godot-maruf](https://github.com/b1tranger/b1t.Godot-maruf), [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.coffeeHubb-demo](https://github.com/b1tranger/b1t.coffeeHubb-demo), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis)
+---
+### \# Useful <br>
 - [b1t.slob](https://github.com/b1tranger/b1t.slob) + [b1t.aard2-web](https://github.com/b1tranger/b1t.aard2-web) &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/) + [Wikipedia](http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/)
+---
 - https://github.com/b1tranger/b1t.Hands-On-Large-Language-Models
 - https://github.com/b1tranger/b1t.Competitive-Programming-A-Complete-Guideline
 - https://github.com/b1tranger/b1t.Re-Malwack (ad blocker)
@@ -25,9 +30,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/b1t.Islamic-Text-Dataset
 
 ---
-### \# friends <br>
-[b1t.Godot-maruf](https://github.com/b1tranger/b1t.Godot-maruf), [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.coffeeHubb-demo](https://github.com/b1tranger/b1t.coffeeHubb-demo), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis)
----
+
 - https://github.com/b1tranger/.github-backup
 - https://github.com/b1tranger/Backup-ou1ts.github.io
 - https://github.com/b1tranger/CP-Solutions
