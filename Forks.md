@@ -1,6 +1,7 @@
 this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
 
+- https://github.com/b1tranger/b1t.slob
 - https://github.com/b1tranger/b1t.Hands-On-Large-Language-Models
 - https://github.com/b1tranger/b1t.Competitive-Programming-A-Complete-Guideline
 - https://github.com/b1tranger/b1t.Re-Malwack (ad blocker)
@@ -41,7 +42,6 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - https://github.com/b1tranger/Programming-Hub
 - https://github.com/b1tranger/programming-with-bros
 - https://github.com/b1tranger/Python-Scripting-Project
-- https://github.com/b1tranger/slob
 - https://github.com/b1tranger/tech-interview-handbook
 - https://github.com/b1tranger/The-Art-of-Computer-Programming-Books
 - https://github.com/b1tranger/uitsBOT
