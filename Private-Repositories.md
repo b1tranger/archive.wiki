@@ -4,7 +4,7 @@ I may or may not leave some out concerning privacy.
 - https://github.com/b1tranger/handcraft_ecom [ family business ]
 - https://github.com/b1tranger/b1tranger.github.io [ portfolio ]
 ---
-### friends
+### \# friends
 - https://github.com/b1tranger/ridaun-demo &larr; [Ridaun's profile](https://github.com/ridaun)
 - https://github.com/b1tranger/jannat-demo &larr; [mobile-git-guide/PDF](https://github.com/user-attachments/files/24351690/spck.editor.guide.for.github.repo.and.live.website.pdf)
 ---
