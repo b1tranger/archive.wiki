@@ -9,7 +9,7 @@ Blog / Articles:
 Programming:
 * [My Website Development Cheat Sheet](https://gist.github.com/b1tranger/b4b87e78cc349a3dee0a530ea1605aa8)
 * [My python learning record](https://gist.github.com/b1tranger/65c517847062857ac68ea6c83a214ac0)
-* [learn.php.md](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8) 
+* [Learning PHP & Laravel](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8) 
 
 Academics:
 * [BRACU Academic Repos](https://gist.github.com/b1tranger/27f476e6b1498c0969c3827918ba7e89)
