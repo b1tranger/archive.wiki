@@ -1,3 +1,4 @@
 - [manjunath5496/The-Art-of-Computer-Programming-Books](https://github.com/manjunath5496/The-Art-of-Computer-Programming-Books)
 - [AdAway/AdAway](https://github.com/AdAway/AdAway)
 - [ZG089/Re-Malwack](https://github.com/ZG089/Re-Malwack)
+- [oU1TS/uitsBOT](https://github.com/oU1TS/uitsBOT)
