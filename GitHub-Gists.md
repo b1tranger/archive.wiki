@@ -6,7 +6,8 @@
 Blog / Articles:
 * [Kiwix vs Aard2: in the pursuit of offline knowledge](https://gist.github.com/b1tranger/d6957db0289ecaf8dbf86f56b5ddc265)
 
-Programming:
+Programming: 
+> [see related repositories](https://github.com/b1tranger/Programming-Records/blob/main/README.md#-related-programming-repositories)
 * [My Website Development Cheat Sheet](https://gist.github.com/b1tranger/b4b87e78cc349a3dee0a530ea1605aa8)
 * [My python learning record](https://gist.github.com/b1tranger/65c517847062857ac68ea6c83a214ac0)
 * [Learning PHP & Laravel](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8) 
