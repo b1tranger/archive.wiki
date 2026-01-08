@@ -10,6 +10,7 @@
 - [Public](https://github.com/b1tranger/archive/wiki/Public-Repositories)
 - [Private](https://github.com/b1tranger/archive/wiki/Private-Repositories)
 - [Forks](https://github.com/b1tranger/archive/wiki/Forks)
+- [Deleted](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
 
 ---
 
