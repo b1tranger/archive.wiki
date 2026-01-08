@@ -5,20 +5,11 @@
 
 ---
 
-> Quick Links
-
-- [Key Repositories](https://github.com/b1tranger/archive/wiki/key-repositories)
-- [Live Websites](https://github.com/b1tranger/archive/wiki/live-websites)
-- [Repository collection](https://github.com/b1tranger/archive/wiki/repo-collection)
-- [Community Projects](https://github.com/b1tranger/archive/wiki/Community-Projects)
-
----
-
 > My Repositories
 
-- [Public Repositories](https://github.com/b1tranger/archive/wiki/Public-Repositories)
+- [Public](https://github.com/b1tranger/archive/wiki/Public-Repositories)
+- [Private](https://github.com/b1tranger/archive/wiki/Private-Repositories)
 - [Forks](https://github.com/b1tranger/archive/wiki/Forks)
-- [Private Repositories](https://github.com/b1tranger/archive/wiki/Private-Repositories)
 
 ---
 
@@ -27,6 +18,15 @@
 - [Courses Archive](https://github.com/b1tranger/archive/wiki/Courses-Archive) 
 - [Academic Projects](https://github.com/b1tranger/archive/wiki/Academic-Projects)
 
+
+---
+
+> Quick Links
+
+- [Key Repositories](https://github.com/b1tranger/archive/wiki/key-repositories)
+- [Live Websites](https://github.com/b1tranger/archive/wiki/live-websites)
+- [Repository collection](https://github.com/b1tranger/archive/wiki/repo-collection)
+- [Community Projects](https://github.com/b1tranger/archive/wiki/Community-Projects)
 
 
 
