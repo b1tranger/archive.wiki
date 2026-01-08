@@ -24,9 +24,9 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - [b1t.slob](https://github.com/b1tranger/b1t.slob) + [b1t.aard2-web](https://github.com/b1tranger/b1t.aard2-web) &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/) + [Wikipedia](http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/)
 ---
 ### \# Utilities
-- Ad Blocker: <br>
-> - https://github.com/b1tranger/b1t.Re-Malwack &larr; [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
-> - https://github.com/b1tranger/b1t.AdAway &larr; [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
+* Ad Blocker: <br>
+  * https://github.com/b1tranger/b1t.Re-Malwack &larr; [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
+  * https://github.com/b1tranger/b1t.AdAway &larr; [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
 - https://github.com/b1tranger/yt-dlp
 - https://github.com/b1tranger/b1t.FileConverter
 ---
