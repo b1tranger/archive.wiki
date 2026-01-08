@@ -1,10 +1,6 @@
 # Contents
 
-> go home [Home](https://github.com/b1tranger/archive/wiki)
-
-> see my [GitHub Stars / List](https://github.com/b1tranger?tab=stars)
-
-> see my [GitHub Gists](https://gist.github.com/b1tranger) &larr; [Gists List](https://github.com/b1tranger/archive/wiki/GitHub-Gists)
+> [Home](https://github.com/b1tranger/archive/wiki) | [GitHub Stars / List](https://github.com/b1tranger?tab=stars) | [GitHub Gists](https://gist.github.com/b1tranger) &larr; [Gists List](https://github.com/b1tranger/archive/wiki/GitHub-Gists)
 
 ---
 
