@@ -15,7 +15,8 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 
 ---
 ### \# Friends & Communities<br>
-- [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis), [b1t.Islamic-Text-Dataset](https://github.com/b1tranger/b1t.Islamic-Text-Dataset)
+- [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis)
+- [b1t.Islamic-Text-Dataset](https://github.com/b1tranger/b1t.Islamic-Text-Dataset)
 - https://github.com/b1tranger/Programming-Hub
 - https://github.com/b1tranger/programming-with-bros
 <br><br><br>**find Community Projects** [here](https://github.com/b1tranger/archive/wiki/Community-Projects)
