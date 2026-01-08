@@ -3,15 +3,24 @@
 
 > my gists
 
-- [Kiwix vs Aard2: in the pursuit of offline knowledge](https://gist.github.com/b1tranger/d6957db0289ecaf8dbf86f56b5ddc265)
-- [My Website Development Cheat Sheet](https://gist.github.com/b1tranger/b4b87e78cc349a3dee0a530ea1605aa8)
-- [Minor modifications to windows system](https://gist.github.com/b1tranger/602854724cdfcaf8d6272bfc25928117)
-- [My python learning record](https://gist.github.com/b1tranger/65c517847062857ac68ea6c83a214ac0) 
-- [BRACU Academic Repos](https://gist.github.com/b1tranger/27f476e6b1498c0969c3827918ba7e89)
-- [Books around GitHub](https://gist.github.com/b1tranger/fd64cfd4ff674264737b460523431d4c)
-- [VScodeSettings.md](https://gist.github.com/b1tranger/947338764fb8b1bf9960567e7180e0f8)
-- [bdnProjects.md](https://gist.github.com/b1tranger/b8dc6119dd4bf0bb44a49c0dd64df7f4)
-- [learn.php.md](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8)
+Blog / Articles:
+* [Kiwix vs Aard2: in the pursuit of offline knowledge](https://gist.github.com/b1tranger/d6957db0289ecaf8dbf86f56b5ddc265)
+
+Programming:
+* [My Website Development Cheat Sheet](https://gist.github.com/b1tranger/b4b87e78cc349a3dee0a530ea1605aa8)
+* [My python learning record](https://gist.github.com/b1tranger/65c517847062857ac68ea6c83a214ac0)
+* [learn.php.md](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8) 
+
+Academics:
+* [BRACU Academic Repos](https://gist.github.com/b1tranger/27f476e6b1498c0969c3827918ba7e89)
+* [Books around GitHub](https://gist.github.com/b1tranger/fd64cfd4ff674264737b460523431d4c)
+
+Settings:
+* [Minor modifications to windows system](https://gist.github.com/b1tranger/602854724cdfcaf8d6272bfc25928117)
+* [VScodeSettings.md](https://gist.github.com/b1tranger/947338764fb8b1bf9960567e7180e0f8)
+
+Projects:
+* [bdnProjects.md](https://gist.github.com/b1tranger/b8dc6119dd4bf0bb44a49c0dd64df7f4)
 
 ---
 
