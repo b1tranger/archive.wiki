@@ -11,6 +11,7 @@
 - [Books around GitHub](https://gist.github.com/b1tranger/fd64cfd4ff674264737b460523431d4c)
 - [VScodeSettings.md](https://gist.github.com/b1tranger/947338764fb8b1bf9960567e7180e0f8)
 - [bdnProjects.md](https://gist.github.com/b1tranger/b8dc6119dd4bf0bb44a49c0dd64df7f4)
+- [learn.php.md](https://gist.github.com/b1tranger/292f29de25c56a830cc19762445642c8)
 
 ---
 
