@@ -1,5 +1,6 @@
 this is where I will keep my forks list.
 forks are mostly meant to be backups of original works, in case, they (you know)...
+
 ---
 (uncategorized)
 - https://github.com/b1tranger/b1t.awesome-motherfucking-website
@@ -14,7 +15,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 
 ---
 ### \# Friends & Communities<br>
-- [b1t.Godot-maruf](https://github.com/b1tranger/b1t.Godot-maruf), [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis), [b1t.Islamic-Text-Dataset](https://github.com/b1tranger/b1t.Islamic-Text-Dataset)
+- [b1t.uitsBOT](https://github.com/b1tranger/b1t.uitsBOT), [b1t.Apotheosis](https://github.com/b1tranger/b1t.Apotheosis), [b1t.Islamic-Text-Dataset](https://github.com/b1tranger/b1t.Islamic-Text-Dataset)
 - https://github.com/b1tranger/Programming-Hub
 - https://github.com/b1tranger/programming-with-bros
 <br><br><br>**find Community Projects** [here](https://github.com/b1tranger/archive/wiki/Community-Projects)
@@ -23,9 +24,9 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - [b1t.slob](https://github.com/b1tranger/b1t.slob) + [b1t.aard2-web](https://github.com/b1tranger/b1t.aard2-web) &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/) + [Wikipedia](http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/)
 ---
 ### \# Utilities
-- Ad BLocker: <br>
-> - https://github.com/b1tranger/b1t.Re-Malwack 
-> - https://github.com/b1tranger/b1t.AdAway
+- Ad Blocker: <br>
+> - https://github.com/b1tranger/b1t.Re-Malwack [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
+> - https://github.com/b1tranger/b1t.AdAway [(deleted)](https://github.com/b1tranger/archive/wiki/Deleted-Repo)
 - https://github.com/b1tranger/yt-dlp
 - https://github.com/b1tranger/b1t.FileConverter
 ---
