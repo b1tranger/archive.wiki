@@ -7,7 +7,7 @@ community projects
 - [Learning Python](https://github.com/b1tranger/python_G_colab) 
 
 > Handicapped Bros
-- [programming-with-bros](https://github.com/b1tranger/programming-with-bros)
+- [programming-with-bros](https://github.com/b1tranger/b1t.programming-with-bros)
 
 > oU1TS (leetspeack for oUITS)
 
