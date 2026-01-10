@@ -2,3 +2,4 @@
 - [AdAway/AdAway](https://github.com/AdAway/AdAway)
 - [ZG089/Re-Malwack](https://github.com/ZG089/Re-Malwack)
 - [oU1TS/uitsBOT](https://github.com/oU1TS/uitsBOT)
+- [zed-industries/zed](https://github.com/zed-industries/zed)
