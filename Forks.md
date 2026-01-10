@@ -35,7 +35,8 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - AI
 > - https://github.com/b1tranger/b1t.Hands-On-Large-Language-Models 
 - Programming
-> - https://github.com/b1tranger/b1t.Javascript_Template_for_CP
+> - https://github.com/b1tranger/b1t.boot.dev.curriculum
+< - https://github.com/b1tranger/b1t.Javascript_Template_for_CP
 > - https://github.com/b1tranger/b1t.Competitive-Programming-A-Complete-Guideline
 > - https://github.com/b1tranger/b1t.Competitive-Programming-Reference-Bangla
 > - https://github.com/b1tranger/en.javascript.info
