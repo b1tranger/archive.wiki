@@ -5,13 +5,9 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 (uncategorized)
 - https://github.com/b1tranger/b1t.awesome-motherfucking-website
 - https://github.com/b1tranger/b1t.open-source-games
-- https://github.com/b1tranger/b1t.The-Begging-From-The-Beginning
 - https://github.com/b1tranger/b1t.python-script-practice
 - https://github.com/b1tranger/b1t.first-contributions
 - https://github.com/b1tranger/b1t.auto-archiver
-
-
-
 
 ---
 ### \# Friends & Communities<br>
@@ -19,6 +15,7 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 - [b1t.Islamic-Text-Dataset](https://github.com/b1tranger/b1t.Islamic-Text-Dataset)
 - https://github.com/b1tranger/b1t.programming-with-bros
 - https://github.com/b1tranger/b1t.UITS-Programming-Hub
+- https://github.com/b1tranger/b1t.The-Begging-From-The-Beginning
 <br><br><br>**find Community Projects** [here](https://github.com/b1tranger/archive/wiki/Community-Projects)
 ---
 ### # Resources and Archives <br>
