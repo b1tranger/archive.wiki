@@ -19,6 +19,8 @@ forks are mostly meant to be backups of original works, in case, they (you know)
 <br><br><br>**find Community Projects** [here](https://github.com/b1tranger/archive/wiki/Community-Projects)
 ---
 ### # Resources and Archives <br>
+- https://github.com/b1tranger/b1t.awesome-python
+- https://github.com/b1tranger/b1t.awesome-php
 - [b1t.slob](https://github.com/b1tranger/b1t.slob) + [b1t.aard2-web](https://github.com/b1tranger/b1t.aard2-web) &larr; [itkach](https://github.com/itkach) + [Aard2 Project](https://aarddict.org/) + [Wikipedia](http://ftp.halifax.rwth-aachen.de/aarddict/enwiki/)
 - https://github.com/b1tranger/b1t.FMHY
 - https://github.com/b1tranger/b1t.the-book-of-secret-knowledge
