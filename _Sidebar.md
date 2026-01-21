@@ -12,6 +12,8 @@
 - [Forks](https://github.com/b1tranger/archive/wiki/Forks)
 - [Deleted](https://github.com/b1tranger/archive/wiki/Deleted-Forks)
 
+> [People](https://github.com/b1tranger/archive/wiki/people)
+
 ---
 
 > Academic Repositories
