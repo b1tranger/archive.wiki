@@ -5,6 +5,7 @@
 
 Tools:
 * [GitHub_Concepts.md](https://gist.github.com/b1tranger/882ef843c42005b298106439891bc3dd)
+* [FirebaseHostingNote.md](https://gist.github.com/b1tranger/f6cfa529b09fbd5f42c6bfd2127c9bb6)
 
 Blog / Articles:
 * [Kiwix vs Aard2: in the pursuit of offline knowledge](https://gist.github.com/b1tranger/d6957db0289ecaf8dbf86f56b5ddc265)
