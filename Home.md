@@ -10,3 +10,4 @@
 ### \# Quick Links
 - [first-contributions](https://github.com/firstcontributions/first-contributions)
 - [people to follow](https://github.com/b1tranger/b1tranger/blob/main/people.md)
+- [ideas](https://github.com/b1tranger/ideas)
