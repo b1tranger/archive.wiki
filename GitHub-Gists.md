@@ -21,6 +21,7 @@ Academics:
 * [Books around GitHub](https://gist.github.com/b1tranger/fd64cfd4ff674264737b460523431d4c)
 
 Settings:
+* [One click setup scripts](https://gist.github.com/b1tranger/9aba4beaa5eb6919178bc52b7f94cd8b)
 * [Minor modifications to windows system](https://gist.github.com/b1tranger/602854724cdfcaf8d6272bfc25928117)
 * [VScodeSettings.md](https://gist.github.com/b1tranger/947338764fb8b1bf9960567e7180e0f8)
 
